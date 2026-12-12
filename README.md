@@ -702,9 +702,9 @@ CSV or JSON dataset is required.
 
 ## Render Link
 
-**Live application:** TO BE ADDED AFTER DEPLOYMENT
+**Live application:** [TO BE ADDED AFTER DEPLOYMENT](https://cisc121assignment.onrender.com/)
 
-**GitHub repository:** YOUR_GITHUB_REPOSITORY_URL
+**GitHub repository:** [YOUR_GITHUB_REPOSITORY_URL](https://github.com/pb-owen/CISC121Assignment)
 
 ---
 
