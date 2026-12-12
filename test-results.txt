@@ -1,0 +1,27 @@
+test_decimal_count (test_app.TestInputValidation.test_decimal_count) ... ok
+test_duplicate_names (test_app.TestInputValidation.test_duplicate_names) ... ok
+test_empty_input (test_app.TestInputValidation.test_empty_input) ... ok
+test_excessive_count (test_app.TestInputValidation.test_excessive_count) ... ok
+test_invalid_format (test_app.TestInputValidation.test_invalid_format) ... ok
+test_invalid_number (test_app.TestInputValidation.test_invalid_number) ... ok
+test_missing_name (test_app.TestInputValidation.test_missing_name) ... ok
+test_negative_count (test_app.TestInputValidation.test_negative_count) ... ok
+test_too_many_stops (test_app.TestInputValidation.test_too_many_stops) ... ok
+test_valid_input (test_app.TestInputValidation.test_valid_input) ... ok
+test_against_builtin (test_app.TestMergeSort.test_against_builtin) ... ok
+test_already_sorted (test_app.TestMergeSort.test_already_sorted) ... ok
+test_empty_list (test_app.TestMergeSort.test_empty_list) ... ok
+test_equal_counts (test_app.TestMergeSort.test_equal_counts) ... ok
+test_reverse_sorted (test_app.TestMergeSort.test_reverse_sorted) ... ok
+test_single_stop (test_app.TestMergeSort.test_single_stop) ... ok
+test_unsorted_data (test_app.TestMergeSort.test_unsorted_data) ... ok
+test_zero_counts (test_app.TestMergeSort.test_zero_counts) ... ok
+test_no_passengers (test_app.TestSimulation.test_no_passengers) ... ok
+test_recommendation (test_app.TestSimulation.test_recommendation) ... ok
+test_simulation_error (test_app.TestSimulation.test_simulation_error) ... ok
+test_tied_recommendation (test_app.TestSimulation.test_tied_recommendation) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.001s
+
+OK
